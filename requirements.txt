@@ -1,0 +1,7 @@
+# Minimal runtime requirements for the anonymous demo (no training deps)
+
+torch
+transformers
+numpy
+pillow
+opencv-python
